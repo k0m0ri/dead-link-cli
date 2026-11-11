@@ -1,0 +1,22 @@
+{
+  "name": "link-cli",
+  "version": "0.1.0",
+  "description": "Tiny bookmark manager CLI: add, list and search links stored in a JSON file",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "links": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "20.19.43",
+    "typescript": "6.0.3",
+    "vitest": "4.1.12"
+  }
+}
